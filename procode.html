@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madhu portfolio</title>
+    <link rel="stylesheet" href="procode.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo"><span>Mad</span>hu</a>
+        <nav class="navbar">
+            <a href="#" class ="active">Home</a>
+             <a href="D:\html\procode1.html\about.html/about.html">About</a>
+                <a href="skills.html">Skills</a>
+                 <a href="project.html">Projects</a>
+        </nav>
+        <a href="contact.html" class="contact">Contact Us</a>
+    </header>
+    <section class="home">
+        <div class="home-content">
+            <h3>Hi</h3>
+            <h1>I'm <span>Madhumitha</span> </h1>
+            <p> An aspiring Java Full Stack Developer with a strong interest in building modern and responsive web applications.
+                I enjoy transforming ideas into real,user-friendly digital experiences using clean and efficient code.
+            </p>
+            <div class="btn-box">
+                <button class="btn-1"><a href="mailto:madhumitharakesh5@gmail.com">Hire Me</a></button>
+                <button class="btn-2"><a href="resume.html"> Resume</a></button>
+            </div>
+        </div>
+        <div class="img-box">
+            <img src="pic.jpeg" alt="picture">
+        </div>
+    </section>
+    <script>
+        let text="Java Full Stack Developer";
+        let i=0;
+        function typingEffect(){
+            if(i<text.length){
+                document.querySelector(".home-content h1:nth-child(2)").innerHTML+=text.charAt(i);
+                i++;
+                setTimeout(typingEffect,100);
+            }
+        }
+        typingEffect();
+        document.querySelector(".btn-1").onclick=function(){
+            window.location.href="mailto:madhumitharakesh5@gmail.com";
+        }
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+     
+    
+    
+</body>
+</html>

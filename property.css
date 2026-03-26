@@ -1,0 +1,14 @@
+.backgroundcolour{
+    background-color: blueviolet;
+}
+.container{
+    display:grid;
+    grid-template-columns: 2fr 2fr 2fr;
+    gap:20px;
+}
+.items{
+    background-color: rgb(148, 148, 33);
+    padding:5px;
+    overflow-y:scroll;
+    text-size:10px ;
+}

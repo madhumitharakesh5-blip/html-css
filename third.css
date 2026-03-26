@@ -1,0 +1,116 @@
+.backgroundcolour{
+  background-color: rgb(226, 220, 220);
+}.header
+{
+  background-color: cornflowerblue;
+  height:70px;
+  display:flex;
+  align-items: center;
+  padding: 20px;
+
+}
+.logo-text{
+  font-size: 22px;
+  color: blue;
+}
+.logo-img{
+  width:30px;
+  height: auto;
+}
+.logo-box{
+  display:flex;
+  align-items: center;
+  gap: 5px;
+}
+.search-box{
+  flex:1;
+  display: flex;
+  justify-content: center;
+}
+.search-box input{
+  width:70%;
+  height: 40px;
+  font-size: 16px;
+  border: none;
+  border-radius: 3px;
+  padding-left: 15px;
+  outline: none;
+}
+.search-icon
+{
+  margin-left:40px;
+  gap:15px;
+  display: flex;
+}
+.search-icon a{
+  background-color: bisque;
+  text-decoration: none;
+  padding-left: 20px;
+  border-radius: 5px;
+}
+.icons{
+  margin-left: auto;
+  display: flex;
+  gap: 15px;
+}
+.icons a{
+  color: rgb(228, 228, 214);
+  font-size: 20px;
+  text-decoration: none;
+}
+.background{
+  background-color: whitesmoke;
+  padding: 20px;
+  margin-left:5px;
+  border-radius: 4px;
+}
+.background {
+  display: flex;
+  gap:90px;
+  align-items: center;
+  justify-content: flex-start;
+}
+.items p{
+  margin-top: 8px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.backgroundcolour1{
+  background-color:rgb(226, 220, 220) ;
+  padding:10px;
+  border-radius:4px;
+}
+.shop
+{
+  margin:50px;
+  align-items: center;
+}
+.pics{
+  margin-left:10px;
+  background-color: rgb(232, 212, 181);
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap:20px;
+  padding: 20px;
+}
+.product img {
+  height: 200px;
+  width: 200px;
+  object-fit:contain;
+}
+.name{
+  font-size:20px;
+  text-align: justify;
+}
+.price{
+  text-align: justify;
+  font-size: 20px;
+  font-weight:bold;
+  color:rgb(65, 7, 58);
+  
+}
+.old-price{
+  text-decoration: line-through;
+ color: rgb(19, 2, 90);
+}

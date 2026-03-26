@@ -1,0 +1,128 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+     background: linear-gradient(to right,#141e30,#121212);
+}
+.container{
+    max-width: 1200px;
+    margin-left: 50px;
+
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: linear-gradient(to right,#141e30,#121212);
+    backdrop-filter: blur(8px);
+    position: sticky;
+    top:0;
+    color: aliceblue;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: aliceblue;
+}
+nav{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.nav a{
+    color: aliceblue;
+    text-decoration: none;
+    margin-left: 40px;
+    font-size: 20px;
+    transition: transform 0.3s;
+    display: inline-block;
+}
+.nav a:hover{
+    color: #c0cd49;
+    transform: scale(1.05);
+}
+.nav a.active{
+    color: #c0cd49;
+} 
+.main{
+    margin-top: 100px;
+max-width:600px;
+}
+.main h2{
+    font-size: 45px;
+    color: rgb(61, 130, 190);
+    margin-bottom: 5px;
+}
+.main p{
+    font-size: 20px;
+    color:rgb(61, 130, 190);
+    font-weight: 700;
+    margin-bottom:5px;
+}
+.main .hope p{
+    font-size: 18px;
+    color: #d9d9d3;
+    margin-bottom: 20px;
+}
+.buttons{
+    margin-top: 20px;
+}
+.btn{
+    flex: 1;
+    padding: 5px 5px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-right: 15px;
+    transition: background-color 0.3s, color 0.3s;
+}
+.btn.primary{
+    background-color: #d9d9d3;
+    color: #121212;
+     transition: transform 0.3s;
+    display: inline-block;
+}
+.btn.primary:hover{
+    background-color:#a0b23f;
+    color: #121212;
+     transform: scale(1.05);
+}
+.btn.outline{
+    background-color:  #d9d9d3;
+    color: #121212;
+    border: 2px solid #d9d9d3;
+     transition: transform 0.3s;
+    display: inline-block;
+}
+.btn.outline:hover{
+    background-color: #a0b23f;
+    color: #121212;
+     transform: scale(1.05);
+}
+.hero-img{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+}
+.hero-img img{
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: 50% 15%;
+    border: 4px solid #00bcd4;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+      transition: transform 0.3s;
+
+}
+.picture{
+    width:50%;
+    display: flex;
+    justify-content:flex-end;
+}
+
+.picture:hover img{
+    transform: scale(1.05);
+}
